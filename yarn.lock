@@ -4357,9 +4357,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cozy-bar@npm:^37.0.11":
-  version: 37.0.11
-  resolution: "cozy-bar@npm:37.0.11"
+"cozy-bar@npm:^38.2.0":
+  version: 38.2.1
+  resolution: "cozy-bar@npm:38.2.1"
   dependencies:
     classnames: "npm:^2.5.1"
     prop-types: "npm:15.7.2"
@@ -4379,7 +4379,7 @@ __metadata:
     react-dom: ^16 || ^17 || ^18
     react-router-dom: ">=6.14.2"
     twake-i18n: ">=0.3.0"
-  checksum: 10c0/776ca586cb4df4319cd18d2a53b1263268e21fa5372fed56f0b16c7917e3ae4ffdccf2bf863d5aaadf59d2424f41621b0df3a6129f6c564a22c2f8ed4e6ba464
+  checksum: 10c0/0895cf80c1486ee72e30b0ac7dd8c9543648b1e91c6ebc719a672ab42c70c59c142fe8dc80330e4badb12c8a4e2f42adf9b31ed2d10acce921f4a4da9345a454
   languageName: node
   linkType: hard
 
@@ -9853,7 +9853,7 @@ __metadata:
     comlink: "npm:^4.4.2"
     core-js: "npm:3.51.0"
     cozy-app-publish: "npm:0.45.0"
-    cozy-bar: "npm:^37.0.11"
+    cozy-bar: "npm:^38.2.0"
     cozy-client: "npm:^62.3.0"
     cozy-dataproxy-lib: "npm:^4.15.5"
     cozy-device-helper: "npm:^4.0.3"
